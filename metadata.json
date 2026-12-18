@@ -1,0 +1,6 @@
+{
+  "name": "Nononick",
+  "description": "Futuristic digital studio experience for Nononick — bespoke web design, creative UI, interactive 3D web experiences, and live admin control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
